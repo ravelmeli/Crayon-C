@@ -168,11 +168,62 @@ def rumble():
     return 0.35 * lp(rng.standard_normal(n), 0.01) * np.minimum(1, t / 0.5) * np.exp(-np.maximum(0, t - 2.4) * 4)
 
 
-LIB = {'whoosh': whoosh, 'pop': pop, 'click': click, 'tick': tick, 'ching': ching, 'thud': thud, 'stamp': stamp, 'type': typ, 'pin': pin, 'swell': swell, 'rumble': rumble}
-GAIN = {'whoosh': 0.5, 'pop': 0.6, 'click': 0.7, 'tick': 0.5, 'ching': 0.6, 'thud': 0.8, 'stamp': 0.9, 'type': 0.8, 'pin': 0.6, 'swell': 0.6, 'rumble': 0.7}
+def whoosh_short():
+    n = int(0.28 * SR)
+    noise = rng.standard_normal(n)
+    t = np.linspace(0, 1, n)
+    out = np.zeros(n); acc = 0.0
+    for i in range(n):
+        a = 0.03 + 0.35 * np.sin(np.pi * t[i]) ** 2
+        acc += a * (noise[i] - acc); out[i] = acc
+    return 0.9 * out * np.sin(np.pi * t) ** 1.2
+
+
+def click_soft():
+    n = int(0.05 * SR)
+    t = np.arange(n) / SR
+    return 0.5 * np.sin(2 * np.pi * 1800 * t) * np.exp(-t * 160) + 0.15 * lp(rng.standard_normal(n), 0.4) * np.exp(-t * 300)
+
+
+def impact_bass():
+    n = int(1.4 * SR)
+    t = np.arange(n) / SR
+    body = np.sin(2 * np.pi * (38 + 70 * np.exp(-t * 12)) * t) * np.exp(-t * 3.2)
+    hit = lp(rng.standard_normal(n), 0.08) * np.exp(-t * 18)
+    return 0.95 * body + 0.35 * hit
+
+
+def ping():
+    n = int(0.7 * SR)
+    t = np.arange(n) / SR
+    return 0.4 * (np.sin(2 * np.pi * 1760 * t) + 0.35 * np.sin(2 * np.pi * 3520 * t)) * np.exp(-t * 6)
+
+
+def sparkle():
+    n = int(0.9 * SR)
+    out = np.zeros(n)
+    for k, f in enumerate([2093, 2637, 3136, 3951, 4699]):
+        s = int(k * 0.06 * SR); m = n - s
+        tt = np.arange(m) / SR
+        out[s:] += 0.16 * np.sin(2 * np.pi * f * tt) * np.exp(-tt * 7)
+    return out
+
+
+def notification():
+    n = int(0.55 * SR)
+    out = np.zeros(n)
+    for k, f in enumerate([1318, 1976]):
+        s = int(k * 0.12 * SR); m = n - s
+        tt = np.arange(m) / SR
+        out[s:] += 0.45 * (np.sin(2 * np.pi * f * tt) + 0.2 * np.sin(2 * np.pi * 2 * f * tt)) * np.exp(-tt * 9)
+    return out
+
+
+LIB = {'whoosh': whoosh_short, 'click': click_soft, 'impact': impact_bass, 'ping': ping, 'sparkle': sparkle, 'notification': notification, 'whoosh_long': whoosh, 'pop': pop, 'click_hard': click, 'tick': tick, 'ching': ching, 'thud': thud, 'stamp': stamp, 'type': typ, 'pin': pin, 'swell': swell, 'rumble': rumble}
+GAIN = {'whoosh': 0.40, 'click': 0.25, 'impact': 0.9, 'ping': 0.5, 'sparkle': 0.55, 'notification': 0.6, 'whoosh_long': 0.5, 'pop': 0.6, 'click_hard': 0.7, 'tick': 0.5, 'ching': 0.6, 'thud': 0.8, 'stamp': 0.9, 'type': 0.8, 'pin': 0.6, 'swell': 0.6, 'rumble': 0.7}
 sfx = np.zeros(N)
 for fr, kind in sfx_events:
-    s = int(fr / 30 * SR) - (int(0.15 * SR) if kind == 'whoosh' else 0)
+    s = int(fr / 30 * SR) - (int(0.12 * SR) if kind == 'whoosh' else 0)
     x = LIB[kind]() * GAIN[kind]
     s = max(0, s)
     e = min(N, s + len(x))

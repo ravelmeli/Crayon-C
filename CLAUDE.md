@@ -1,4 +1,6 @@
-# Crayon-C — documentary video channel
+# Crayon-C — documentary video channel "Matita Nera"
+
+Channel name: **Matita Nera** (use it in subscribe pop-ups, end cards, CTAs).
 
 Videos are made with the "2D Documentary Video Engine" skill (stick-figure documentaries in code, Remotion).
 Each video lives in its own folder (e.g. `nvidia-doc/`).
@@ -12,6 +14,7 @@ Each video lives in its own folder (e.g. `nvidia-doc/`).
 ## Production standard v2 (Dec 2026, from Paper Billions reference analysis — see docs/analisi_riferimento_paper_billions.md)
 - Pilot: `buffett-v2-short-it/` (Buffett Short remade). Reuse its `src/v2/` (board+host `HO`, YearTicker HUD, Snowball, SubscribePop, House3D via @remotion/three — render with `--gl=angle`, ~5 s/frame for 3D at 1080p) and `audio_v2.py` (procedural music bed + SFX from `src/dumpsfx.ts` events; mix: VO compressed, music sidechain-ducked, loudnorm ≈ -15 LUFS).
 - Light warm theme (target mean luma ≥ 100), entry settle-zoom + blur on cuts, card fade-in, end CTA.
+- SFX scheme (user spec): `whoosh-short` 40% on chapter/section changes; `click-soft` 25% between beats; `impact-bass` on the hook (~5 s); `pop` and `ping` on numbers/lists/reveals; `sparkle` on idea/lesson moments; `notification` on the final call to action (and the subscribe pop-up). Implemented in `buffett-v2-short-it/src/dumpsfx.ts` + `audio_v2.py` (synthesized).
 
 ## History
 1. "Why Nvidia Would Fail Without Jensen Huang" — news, English, 1 min (`nvidia-doc/`).

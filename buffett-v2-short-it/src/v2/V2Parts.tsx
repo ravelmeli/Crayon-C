@@ -205,8 +205,8 @@ export const SubscribePop: React.FC<{f: number; len: number}> = ({f, len}) => {
 	return (
 		<div style={{position: 'absolute', top: 980, width: 1080, display: 'flex', justifyContent: 'center', opacity: Math.min(inT, outT), transform: `translateY(${(1 - inT) * 60}px)`}}>
 			<div style={{display: 'flex', alignItems: 'center', gap: 18, background: '#fff', border: `5px solid ${INK}`, borderRadius: 60, padding: '14px 26px 14px 16px', boxShadow: '0 10px 0 rgba(0,0,0,0.3)'}}>
-				<div style={{width: 76, height: 76, borderRadius: 38, background: '#F0CDAD', border: `4px solid ${INK}`, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: CAPS, fontSize: 34}}>CC</div>
-				<div style={{fontFamily: CAPS, fontSize: 46, color: INK}}>Crayon Capital</div>
+				<div style={{width: 76, height: 76, borderRadius: 38, background: '#1A1A1A', border: `4px solid ${INK}`, display: 'flex', alignItems: 'center', justifyContent: 'center'}}><svg width={44} height={44} viewBox="0 0 44 44"><path d="M 8 36 L 30 8 L 37 14 L 15 42 L 6 42 Z" fill="#F4F1EA" /><path d="M 6 42 L 8 36 L 15 42 Z" fill="#1A1A1A" stroke="#F4F1EA" strokeWidth={2} /></svg></div>
+				<div style={{fontFamily: CAPS, fontSize: 46, color: INK}}>Matita Nera</div>
 				<div style={{fontFamily: CAPS, fontSize: 40, color: '#fff', background: clicked ? '#6A6A6A' : '#C33631', borderRadius: 40, padding: '10px 26px', transform: `scale(${f > 24 && f < 30 ? 0.9 : 1})`}}>{clicked ? 'ISCRITTO ✓' : 'ISCRIVITI'}</div>
 			</div>
 		</div>
