@@ -9,6 +9,10 @@ Each video lives in its own folder (e.g. `nvidia-doc/`).
 - Default pace: Fast.
 - Rendering: do NOT send a low-res preview for review. Once the storyboard is done, render the final 1080p MP4 directly and deliver it (user request, Nov 2026).
 
+## Production standard v2 (Dec 2026, from Paper Billions reference analysis — see docs/analisi_riferimento_paper_billions.md)
+- Pilot: `buffett-v2-short-it/` (Buffett Short remade). Reuse its `src/v2/` (board+host `HO`, YearTicker HUD, Snowball, SubscribePop, House3D via @remotion/three — render with `--gl=angle`, ~5 s/frame for 3D at 1080p) and `audio_v2.py` (procedural music bed + SFX from `src/dumpsfx.ts` events; mix: VO compressed, music sidechain-ducked, loudnorm ≈ -15 LUFS).
+- Light warm theme (target mean luma ≥ 100), entry settle-zoom + blur on cuts, card fade-in, end CTA.
+
 ## History
 1. "Why Nvidia Would Fail Without Jensen Huang" — news, English, 1 min (`nvidia-doc/`).
 2. Same topic, Italian, 5 min — project `nvidia-it/` (script `nvidia-it/docs/script.md`, cleaned VO `nvidia-it/public/vo_it.wav`) — rendered 1080p, 5:40, 128 beats. 
@@ -23,3 +27,4 @@ Each video lives in its own folder (e.g. `nvidia-doc/`).
 11. Short "L'uomo che vendette la Torre Eiffel" (Victor Lustig, 1925) — evergreen, Italian, 9:16, 1:24 — project `eiffel-short-it/` (vertical engine + `src/short/EifTpl.tsx`: Eiffel Tower set, Hôtel de Crillon salon, Alcatraz cell; forged-letter, cash, route-map inserts) — rendered.
 12. Short "La BCE sta per alzare i tassi: quanto sale il tuo mutuo?" — news, Italian, 9:16, 1:18 — project `bce-short-it/` (vertical engine + BollTpl + `src/short/BceTpl.tsx`: ECB tower day/night, Euribor chart; car/brake, chain, mortgage-rate inserts; ECB meeting 17 Dec 2026 = expected hike, not yet decided) — rendered.
 13. Short "Tulipomania: quando un bulbo costava come una casa" (1637) — evergreen, Italian, 9:16, 1:19 — project `tulipani-short-it/` (vertical engine + `src/short/TulTpl.tsx`: tulip field + windmill, Amsterdam canal, tavern/Haarlem auction, tulip-price chart; tulip/virus, contract, price-drop, book inserts) — rendered. Next: news.
+14. Buffett Short **v2** (all improvements) — `buffett-v2-short-it/out/buffett_short_it_9x16_v2.mp4`, 1:19, luma 127, -15 LUFS, music+SFX, 3D house shots.
