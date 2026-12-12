@@ -1,0 +1,20 @@
+import {BEATS_PML} from './scenes/BeatsPml';
+import {EXCERPT_TOTAL} from './scenes/VideoPml';
+import * as fs from 'fs';
+const amb = (b: any): string => {
+	const p = b.p ?? {};
+	const set = p.set ?? p.base?.p?.set;
+	if (b.tpl === 'anchor') return p.night ? 'nightout' : 'birds';
+	if (b.tpl === 'queue' || set === 'branch') return 'crowd';
+	if (b.tpl === 'factory3d' || set === 'dairy') return 'machine';
+	if (set === 'collecchio') return 'birds';
+	if (set === 'track') return 'track';
+	if (set === 'super' || b.tpl === 'carton3d' || b.tpl === 'tagCarton') return 'super';
+	if (set === 'deli') return 'shop';
+	if ((set === 'bank' || set === 'office') && p.mood === 'night') return 'roomnight';
+	if (set === 'bank' || set === 'office' || b.tpl === 'topDesk') return 'room';
+	if (b.tpl === 'stageCarton') return 'hall';
+	return 'room';
+};
+fs.writeFileSync('out/amb.json', JSON.stringify(BEATS_PML.filter((b) => b.at < EXCERPT_TOTAL).map((b) => [b.at, Math.min(b.to, EXCERPT_TOTAL), amb(b)])));
+console.log('ok');
