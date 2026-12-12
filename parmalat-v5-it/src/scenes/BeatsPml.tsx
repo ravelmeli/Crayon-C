@@ -254,7 +254,18 @@ for (let pass = 0; pass < 3; pass++) {
 		if (!mid.length && to - r[0] >= 130) mid = LINES.flatMap((l) => l.words.map((w) => Math.round(w.s * 30) - 2)).filter((c) => c > r[0] + 45 && c < to - 45);
 		if (!mid.length) return;
 		const cut = mid.reduce((best, c) => (Math.abs(c - (r[0] + to) / 2) < Math.abs(best - (r[0] + to) / 2) ? c : best), mid[0]);
-		const p = r[2];
+		let p = r[2];
+		if ((p.A ?? []).some((x: any) => x.walk)) {
+			// keep walkers continuous across the sub-cut: first shot walks to the split point, second continues from there
+			const fr = (cut - r[0]) / (to - r[0]);
+			const part = (x: any, k: 0 | 1) => {
+				if (!x.walk) return x;
+				const m = x.walk[0] + (x.walk[1] - x.walk[0]) * fr;
+				return {...x, walk: k === 0 ? [x.walk[0], m] : [m, x.walk[1]]};
+			};
+			r[2] = {...p, A: p.A.map((x: any) => part(x, 0))};
+			p = {...p, A: p.A.map((x: any) => part(x, 1))};
+		}
 		const c0 = p.cam ?? [960, 540, 1.2];
 		const tighter = (pass + i) % 2 === 0;
 		const nc = tighter ? [c0[0], c0[1] - 20, c0[2] * 1.35] : [c0[0] + (i % 2 ? 120 : -120), c0[1], Math.max(1.0, c0[2] * 0.85)];
