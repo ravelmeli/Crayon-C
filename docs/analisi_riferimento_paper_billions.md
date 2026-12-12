@@ -37,3 +37,15 @@ Videos analysed (downloaded by the user, kept only in the session scratchpad, no
 5. One big metaphor per chapter.
 6. 2.5D first (perspective planes, real shadows, depth blur, flip counters), then 1–2 true 3D hero shots per video with @remotion/three.
 7. Subscribe pop-up + end card.
+
+## Reference C (3rd video, 22:53) — "Why Warren Buffett was so important" (same channel)
+Measured: 11.2 cuts/min, median shot 3.8 s, mean luma 98.8 (darker, more night/drama scenes), -14.9 LUFS, LRA 3.5, music bed floor ~-35 dB, SFX on ~40% of cuts.
+New devices vs A/B:
+- Magnifying-glass lens: a circular lens held by a character shows another scene inside (2008 crash in flames) — used as transition/insert.
+- Narrator anchor: the subject in an armchair framed by a porch window, revisited (cold open, recap).
+- Price tag on the object itself ("$31,500 · 1958" hanging from the Omaha house) — same idea as our v4 tag.
+- Scrapbook / photo-album pages (polaroids), sewing-pattern + newspaper clippings collage on cork.
+- Dramatic lighting: glowing cash tower "$350B" under a spotlight at night, neon city, red Fed seal cracking.
+- Foreground silhouettes (backs of heads in a classroom/auditorium) for depth; big crowds.
+- Triptych panels (same character three times), chalkboard lessons ("BUY $1 FOR 50¢").
+- Balance: bright day scenes alternate with dark night scenes (mean luma ~100), not uniformly bright.
