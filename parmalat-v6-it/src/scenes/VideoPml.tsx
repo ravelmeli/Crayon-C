@@ -53,7 +53,7 @@ const Host: React.FC<{i: number}> = ({i}) => {
 					<P f={prev.to - prev.at + f} len={prev.to - prev.at} abs={prev.to + f} p={prev.p ?? {}} />
 				</AbsoluteFill>
 			)}
-			<AbsoluteFill style={{transform: `translateX(${tx}px) scale(${sc})`, filter: `${blur ? `blur(${blur}px) ` : ''}saturate(1.28) contrast(1.07)`, opacity: op, clipPath: clip}}>
+			<AbsoluteFill style={{transform: `translateX(${tx}px) scale(${sc})`, filter: `${blur ? `blur(${blur}px) ` : ''}saturate(1.28) contrast(1.09) brightness(0.91)`, opacity: op, clipPath: clip}}>
 				<C f={f} len={len} abs={b.at + f} p={p} />
 				{p.mood === 'night' && <NightGrade lights={p.lights} />}
 				{p.rays && <Rays x={p.rays} f={f} />}
