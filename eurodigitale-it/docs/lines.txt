@@ -1,0 +1,189 @@
+0 0 9 Roma.
+1 17 29 Un bar.
+2 43 68 Le otto di mattina.
+3 80 102 Un caffè.
+4 117 139 Un euro e venti.
+5 155 180 Paghi con la carta.
+6 200 208 Bip.
+7 233 352 In mezzo secondo quel pagamento ha fatto un viaggio molto più lungo di te.
+8 388 446 Molto spesso passa per un circuito americano,
+9 460 502 visa o mastercard.
+10 519 716 Secondo la banca centrale europea, quasi due pagamenti con carta su tre nell'area euro passano da società non europee.
+11 733 774 Ma è con la parte strana.
+12 794 946 Nella notte tra il 9 e il 10 dicembre, a Bruxelles, l'Europa ha deciso di costruire la sua alternativa,
+13 963 1029 una moneta nuova che ha sempre l'euro,
+14 1059 1077 un euro nuovo,
+15 1098 1125 lo stesso euro.
+16 1146 1171 Allora cosa cambia?
+17 1193 1220 Che sta nel telefono?
+18 1246 1271 Comi i soldi in banca?
+19 1294 1301 No.
+20 1316 1345 E qui comincia il bello,
+21 1364 1547 perché quei soldi non sarebbero della tua banca, sarebbero della banca centrale, come le banconote nel tuo portafoglio.
+22 1571 1649 Ma allora cos'è esattamente l'euro digitale?
+23 1661 1702 E perché qualcuno ne appaura?
+24 1874 1897 Torniamo al bar.
+25 1912 2021 Quando paghi con la carta, i soldi non si muovono come una moneta sul bancone.
+26 2036 2095 La tua banca parla con la banca del varista.
+27 2108 2163 In mezzo, quasi sempre, c'è un circuito.
+28 2173 2240 E il circuito chiede una piccola commissione.
+29 2255 2293 A pagarla è il varista.
+30 2317 2357 Quanto mi costa questo caffè?
+31 2371 2395 Un euro e venti.
+32 2410 2435 A me quanto resta?
+33 2452 2467 Un po' meno.
+34 2491 2525 Chi si prende la differenza?
+35 2548 2597 Gente che non ha mai visto il tuo bar.
+36 2621 2681 In Italia abbiamo anche un circuito nostro,
+37 2692 2710 il Bancomat.
+38 2722 2738 Funziona bene.
+39 2755 2770 Ma un limite.
+40 2786 2855 Fuori dall'Italia e online spesso non basta.
+41 2874 3010 E allora, per comprare all'estero o su internet, si passa dai grandi circuiti internazionali.
+42 3031 3199 Secondo dati citati dalla stampa italiana, alcune commissioni pagate dai negozi sono quasi raddoppiate in pochi anni,
+43 3211 3308 dallo 0 ,27% allo 0 ,44,
+44 3340 3372 piccole percentuali,
+45 3385 3431 su miliardi di caffè.
+46 3532 3601 L'idea della BCE è semplice da dire.
+47 3619 3643 Un euro digitale.
+48 3659 3720 Emesso dalla banca centrale, come le banconote,
+49 3736 3809 lo tieni in un portafoglio sul telefono, o su una carta,
+50 3827 3866 il usi in tutta l'area euro,
+51 3882 3919 nei negozi, online,
+52 3930 3940 tra amici.
+53 3975 4096 A guidare il progetto nel comitato esecutivo della BCE c'è un italiano,
+54 4110 4144 Piero Cipollone,
+55 4160 4250 la sua promessa più concorrenza meno costi.
+56 4273 4331 E poi c'è la parte che sembra fantascienza.
+57 4345 4426 L'euro digitale dovrà funzionare anche offline,
+58 4441 4463 senza internet.
+59 4475 4600 Due telefoni vicini e il pagamento passa, come una banconota che cambia mano.
+60 4621 4655 E se cade la rete,
+61 4669 4688 paghi lo stesso.
+62 4705 4741 E se mi rubano il telefono,
+63 4754 4805 come se ti rubassero il portafoglio.
+64 4825 4860 Quindi è contante,
+65 4877 4886 quasi.
+66 4909 5037 Quasi perché il contante non lascia tracce, il digitale sì, almeno online.
+67 5053 5200 Secondo la BCE, per i pagamenti offline, solo chi paga e chi riceve conosceranno i dettagli.
+68 5200 5243 Come per il contante.
+69 5266 5323 Ma per molti la domanda vera è un'altra.
+70 5339 5380 Chi guarda i miei pagamenti?
+71 5475 5602 Il 10 dicembre, Parlamento Europeo e Consiglio raggiungono un accordo politico.
+72 5614 5640 Ecco cosa c'è dentro.
+73 5662 5722 Primo, i servizi di base sono gratis.
+74 5733 5834 Tenere euro digitali, inviarli, riceverli, gratis.
+75 5845 5866 Anche tra persone.
+76 5891 5979 Secondo, per i piccoli pagamenti, fino a 10 euro,
+77 5991 6039 il negozio non paga con missioni.
+78 6049 6156 Il nostro caffè da 1 euro e 20 quindi arriverà ben entero al barista.
+79 6174 6223 Terzo, il contante resta.
+80 6236 6351 L'accordo prevede nuove garanzie perché le banconote continuino a essere accettate.
+81 6373 6387 E quarto,
+82 6398 6414 un tetto.
+83 6425 6494 Non potrai tenere quanto vuoi in euro digitali.
+84 6509 6611 Il limite lo fisserà la BCE, dentro un massimo deciso dai governi.
+85 6627 6696 La Presidente della BCE, Christine Lagarde,
+86 6709 6785 ha indicato una cifra intorno ai 3 .000 euro a persona.
+87 6797 6856 Ma per legge il numero non c'è ancora.
+88 6879 6958 Perché è un limite per proteggere le banche?
+89 6977 6991 Da cosa?
+90 7009 7021 Da noi.
+91 7039 7148 Se tutti spostano i risparmi sul telefono, i conti in banca si svuotano.
+92 7244 7395 Le banche vivono dei nostri depositi, con cui i soldi fanno prestiti, mutui finanziamente alle imprese.
+93 7423 7474 Ora immagina una giornata di panico,
+94 7489 7535 una notizia brutta su una banca.
+95 7553 7694 Con un app, milioni di persone potrebbero spostare tutto in euro digitali in pochi minuti.
+96 7711 7741 Ecco perché il tetto.
+97 7757 7912 E perché, sopra il tetto, i soldi in arrivo potranno essere girati automaticamente sul conto normale.
+98 7931 8020 Le imprese potranno avere un limite diverso, anche zero.
+99 8030 8130 Riceveranno euro digitali, ma finiranno subito sul loro conto.
+100 8150 8207 Cipollone però sostiene un'altra tesi.
+101 8216 8291 L'euro digitale aiuterà alle banche europee.
+102 8301 8401 Perché darà loro un circuito comune, invece di pagare quegli americani.
+103 8419 8566 Per la BCE non è un concorrente delle banche, è un concorrente di visa e mastercard.
+104 8660 8705 Non tutti sono convinti.
+105 8717 8762 Le critiche principali sono tre.
+106 8777 8809 La prima, la privacy.
+107 8821 8931 Una moneta pubblica digitale potrebbe in teoria essere controllata.
+108 8945 9059 La risposta dell'Europa, regole sulla riservatezza e il contante che resta.
+109 9078 9118 La seconda, i costi.
+110 9133 9213 Banche e negozi dovranno aggiornare sistemi e casse.
+111 9225 9325 I negozi avranno 18 mesi dal lancio per iniziare ad accettarlo.
+112 9345 9433 La terza, a cosa serve se paghiamo già con il telefono?
+113 9458 9482 Pago già con l'app.
+114 9503 9532 Con quale circuito?
+115 9553 9566 Non lo so.
+116 9584 9594 Ecco.
+117 9609 9628 E cambia qualcosa?
+118 9628 9676 Per te poco,
+119 9691 9724 per l'Europa molto.
+120 9751 9807 Ed è qui il punto politico.
+121 9820 9982 In un mondo diviso, i sistemi di pagamento sono infrastrutture, come le strade o la corrente elettrica.
+122 9998 10089 Chi controlla i pagamenti controlla un pezzo di economia.
+123 10187 10262 Per capire cosa cambierebbe davvero prendiamo tre persone,
+124 10276 10318 stesso bar, stesso caffè.
+125 10337 10499 La prima è Anna, 78 anni, paga sempre in contanti e non ha intenzione di smettere.
+126 10514 10649 Per lei l'accordo dice una cosa importante, il contante resta e va accettato.
+127 10660 10713 Nessuno la obbligherà a usare il telefono,
+128 10729 10775 e se un giorno volessi provare,
+129 10790 10868 l'euro digitale potrà stare anche su una carta.
+130 10881 10925 Senza app, senza internet.
+131 10952 10990 Devo usare il telefono?
+132 11010 11016 No.
+133 11033 11070 Devo aprire un conto nuovo?
+134 11087 11113 Basta quello che hai.
+135 11132 11200 E le mie monete valgono come prima.
+136 11224 11275 Il secondo è Marco, il barista.
+137 11292 11348 Ogni giorno vende centinaia di caffè.
+138 11348 11395 Quasi tutti pagati con la carta.
+139 11411 11498 Ogni pagamento gli lascia in tasca un po' meno di 1 ,20 euro.
+140 11506 11623 Con l'euro digitale sotto i 10 euro la commissione per lui sparisce.
+141 11635 11680 Ma dovrà aggiornare la cassa.
+142 11691 11749 E avrà 18 mesi di tempo per farlo.
+143 11767 11791 Quanto risparmio?
+144 11810 11854 Dipende da quanti pagano così.
+145 11873 11904 E se nessuno lo usa?
+146 11920 11941 Allora niente.
+147 11978 12020 La terza è Giulia,
+148 12033 12055 22 anni.
+149 12069 12165 Studia in Erasmus a Lisbona e il weekend va a Berlino.
+150 12184 12250 Oggi, per pagare all'estero o online,
+151 12265 12302 il Bancomat spesso non basta.
+152 12322 12442 Con l'euro digitale, lo stesso portafoglio funzionerebbe in tutta l'area euro,
+153 12455 12511 dal bar di Roma al chiosco di Lisbona.
+154 12532 12600 E se deve restituire 10 euro a una amica,
+155 12616 12644 da telefono a telefono.
+156 12660 12675 Gratis.
+157 12710 12730 Tre persone,
+158 12746 12764 tre caffè,
+159 12777 12803 lo stesso euro.
+160 12901 12934 Ora la parte pratica.
+161 12955 12974 Non è domani.
+162 12992 13125 Il testo dell'accordo deve ancora essere approvato formalmente da Parlamento e Consiglio.
+163 13125 13303 Poi la BCE prevede una fase pilota di 12 mesi, a partire dalla seconda metà del 2027,
+164 13316 13352 in un ambiente controllato.
+165 13372 13441 E la prima emissione la decide la BCE.
+166 13457 13516 L'obiettivo indicato è il 2029.
+167 13537 13575 Quindi nel portafoglio,
+168 13592 13619 non ancora.
+169 13635 13655 Nel telefono,
+170 13672 13711 forse fra tre anni.
+171 13732 13750 E il caffè?
+172 13771 13811 Il caffè si paga come oggi.
+173 13915 13949 Torniamo al nostro bar.
+174 13970 14071 Fra qualche anno potresti avere tre modi di pagare lo stesso caffè.
+175 14086 14123 Le monete come sempre.
+176 14141 14177 La carta, come oggi,
+177 14192 14224 o l'euro digitale.
+178 14241 14264 Gratis per te,
+179 14275 14318 senza commissione per ribarista,
+180 14331 14383 senza un circuito straniario in mezzo.
+181 14413 14488 Che funzioni o no dipenderà da una cosa sola?
+182 14510 14537 Se lo useremo.
+183 14558 14647 Perché una moneta in fondo vale finché le persone ci credono.
+184 14681 14746 Il caffè costa sempre un euro e venti.
+185 14762 14813 La differenza è chi in casse il resto.
+186 14844 14881 Se ti piacciono queste storie,
+187 14892 14924 iscriviti a Matita Nera.
+188 14924 14959 Alla prossima.
