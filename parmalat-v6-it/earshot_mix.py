@@ -27,17 +27,17 @@ for fr, kind in ev:
     if kind == 'ping': x = x[: int(1.2 * SR)] * np.linspace(1, 0, min(len(x), int(1.2 * SR))) ** 0.5
     e = min(N, s + len(x)); sfx[s:e] += x[: e - s]
 # ambience beds: layers of seamless loops per kind
-LAY = {
-    'room': [('amb_room', -8)],
-    'roomnight': [('amb_room', -8), ('amb_fridge', -14), ('amb_clock', -16)],
-    'crowd': [('amb_cafe', -9)],
-    'machine': [('amb_factory', -10)],
-    'birds': [('amb_forest', -9)],
-    'nightout': [('amb_crickets', -10)],
-    'super': [('amb_cafe', -14), ('amb_fridge', -12)],
-    'shop': [('amb_cafe', -12)],
-    'track': [('amb_street', -8), ('amb_cafe', -14)],
-    'hall': [('amb_room', -8), ('amb_cafe', -18)],
+LAY = {  # Dec 2026: user found background sounds a bit too loud -> every bed >= ~22 dB under the VO
+    'room': [('amb_room', -17)],
+    'roomnight': [('amb_room', -17), ('amb_fridge', -21), ('amb_clock', -21)],
+    'crowd': [('amb_cafe', -12)],
+    'machine': [('amb_factory', -13)],
+    'birds': [('amb_forest', -10)],
+    'nightout': [('amb_crickets', -12)],
+    'super': [('amb_cafe', -18), ('amb_fridge', -17)],
+    'shop': [('amb_cafe', -14)],
+    'track': [('amb_street', -13), ('amb_cafe', -19)],
+    'hall': [('amb_room', -16), ('amb_cafe', -22)],
 }
 LOOPS = {n: load(n + '.wav') for n in {l for v in LAY.values() for l, _ in v}}
 def loop(name, a, n):
