@@ -57,7 +57,7 @@ export const mouthAt = (absFrame: number, from: number, to: number): MouthShape 
 	if ((LOUD[absFrame] ?? 0) < 0.12) return 'closed';
 	const letters = w.w.replace(/[^\p{L}]/gu, '');
 	if (!letters) return 'smallO';
-	const k = Math.min(letters.length - 1, Math.floor(((t - w.s) / Math.max(0.05, w.e - w.s)) * letters.length));
+	const k = Math.max(0, Math.min(letters.length - 1, Math.floor(((t - w.s) / Math.max(0.05, w.e - w.s)) * letters.length)));
 	// look ahead to the nearest vowel so consonant clusters don't flicker
 	for (let d = 0; d < 3 && k + d < letters.length; d++) {
 		const sh = vowelShape(letters[k + d]);
