@@ -71,6 +71,10 @@ Ma c'è un problema. Modigliani ha scolpito poco. Delle ventisei sculture che gl
 Vera Durbè ci crede davvero. Dice di "sentire" che le opere sono lì sotto.
 Il Comune dà le autorizzazioni. Arriva una draga. E a metà luglio, il Fosso Reale comincia a essere svuotato.
 
+[CTA: ISCRIVITI — pop-up Matita Nera] Prima di scendere nel fango con loro, una cosa veloce.
+Se ti piacciono le storie di beffe, truffe e misteri come questa, iscriviti a Matita Nera. È gratis, e ci aiuta a raccontarne tante altre.
+E adesso... vediamo cosa c'è là sotto.
+
 [CHAPTER: Otto giorni di fango]
 
 I giorni passano. E la benna tira su di tutto.
@@ -213,4 +217,7 @@ E le teste? Esistono ancora. Ogni tanto vengono esposte di nuovo. Non più come 
 
 [CARD] In fondo al Fosso Reale, forse, ci sono ancora le vere teste di Modigliani. Ma nessuno, da allora, ha più avuto il coraggio di cercarle.
 
-Se ti piacciono le storie di truffe, beffe e misteri, iscriviti a Matita Nera. E dimmi nei commenti: tu ci saresti cascato?
+[CTA: COMMENTA + ISCRIVITI — schermata finale]
+E adesso tocca a te. Se fossi stato un esperto, davanti a quella testa appena uscita dal fango… tu ci saresti cascato?
+Scrivimelo nei commenti: leggo tutto.
+E se questa storia ti è piaciuta, iscriviti a Matita Nera e attiva la campanella. La prossima beffa è già in arrivo.
